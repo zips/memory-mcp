@@ -1,0 +1,24 @@
+{
+  "name": "memory-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that gives AI agents a long-term memory kept in a plain file on your machine.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "memory-mcp": "dist/cli.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
